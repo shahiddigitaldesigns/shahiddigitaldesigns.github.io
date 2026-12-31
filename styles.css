@@ -61,3 +61,5 @@ footer ul{list-style:none;padding:0;line-height:1.9}.copy{text-align:center;opac
 .searchbox input{width:min(420px,78%);height:44px;padding:8px 18px;font-size:15px}.searchbox button{height:44px;padding:0 22px;font-size:15px}
 
 .foot-brand{background:#fff;border-radius:18px;padding:10px 18px;display:inline-flex;align-items:center;gap:10px}
+
+.logo-name{height:96px;max-width:640px}
