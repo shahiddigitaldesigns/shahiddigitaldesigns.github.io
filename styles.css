@@ -13,7 +13,7 @@ a{color:#0e5a5a;text-decoration:none}img{max-width:100%}
 .pill-menu{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 10px;align-items:center}
 .pill-menu a{font-family:Arial,sans-serif;font-weight:700;color:#0e5a5a;border:2px solid #0e7c7c;border-radius:999px;padding:9px 22px;background:#fff}
 .pill-menu a:hover{background:#0e7c7c;color:#fff}
-.searchbox{margin:10px auto 4px;width:min(520px,92%)}.searchbox input{width:100%;box-sizing:border-box;border:2px solid #c9a227;border-radius:999px;padding:11px 20px;font-size:16px;text-align:left;background:#fff}
+.searchbox{flex:1 1 100%;display:flex;justify-content:center;margin:8px auto 2px;width:100%}.searchbox input{width:min(520px,92%);box-sizing:border-box;border:2px solid #c9a227;border-radius:999px;padding:11px 20px;font-size:16px;text-align:left;background:#fff}
 .strip{overflow:hidden;padding:6px 0}.strip-track{display:flex;gap:12px;width:max-content;animation:tick 70s linear infinite}
 .strip-pill{font-family:Arial,sans-serif;font-size:14px;border:1.5px solid #c9a227;color:#0e5a5a;border-radius:999px;padding:7px 16px;background:#fff8e6;white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:18px}
