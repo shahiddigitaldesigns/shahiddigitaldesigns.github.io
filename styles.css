@@ -13,7 +13,7 @@ a{color:#0e5a5a;text-decoration:none}img{max-width:100%}
 .pill-menu{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 10px;align-items:center}
 .pill-menu a{font-family:Arial,sans-serif;font-weight:700;color:#0e5a5a;border:2px solid #0e7c7c;border-radius:999px;padding:9px 22px;background:#fff}
 .pill-menu a:hover{background:#0e7c7c;color:#fff}
-.searchbox{margin-left:auto}.searchbox input{border:2px solid #c9a227;border-radius:999px;padding:9px 16px;font-size:15px;min-width:210px}
+.searchbox{margin:10px auto 4px;width:min(520px,92%)}.searchbox input{width:100%;box-sizing:border-box;border:2px solid #c9a227;border-radius:999px;padding:11px 20px;font-size:16px;text-align:left;background:#fff}
 .strip{overflow:hidden;padding:6px 0}.strip-track{display:flex;gap:12px;width:max-content;animation:tick 70s linear infinite}
 .strip-pill{font-family:Arial,sans-serif;font-size:14px;border:1.5px solid #c9a227;color:#0e5a5a;border-radius:999px;padding:7px 16px;background:#fff8e6;white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:18px}
@@ -51,3 +51,5 @@ footer ul{list-style:none;padding:0;line-height:1.9}.copy{text-align:center;opac
 .prod img{width:100%;max-height:560px;object-fit:contain;background:#f7f2df;border-radius:10px}
 @media(max-width:900px){.grid,.grid.all,.how,.foot-grid{grid-template-columns:repeat(2,1fr)}.slide,.prod{grid-template-columns:1fr}.searchbox{margin-left:0}}
 @media(max-width:560px){.grid,.grid.all,.how,.foot-grid{grid-template-columns:1fr}}
+
+.logo-name{height:72px;width:auto;max-width:520px;object-fit:contain;display:block}@media(max-width:700px){.logo-name{height:48px;max-width:300px}}
