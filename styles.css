@@ -63,3 +63,5 @@ footer ul{list-style:none;padding:0;line-height:1.9}.copy{text-align:center;opac
 .foot-brand{background:#fff;border-radius:18px;padding:10px 18px;display:inline-flex;align-items:center;gap:10px}
 
 .logo-name{height:96px;max-width:640px}
+
+.brand{background:#fff;border-radius:18px;padding:10px 22px;display:inline-flex}
