@@ -152,3 +152,5 @@ footer p{line-height:1.6}
   .foot-grid,.steps{grid-template-columns:1fr}
   .prod h1{font-size:32px}
 }
+
+.ticker{background:#071f45;color:#fff;overflow:hidden;padding:8px 0}.ticker-track{display:flex;gap:48px;width:max-content;animation:tick 28s linear infinite}.ticker-track span{white-space:nowrap;font-weight:700}@keyframes tick{to{transform:translateX(-50%)}}
