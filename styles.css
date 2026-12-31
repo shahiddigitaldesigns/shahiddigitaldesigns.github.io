@@ -53,3 +53,5 @@ footer ul{list-style:none;padding:0;line-height:1.9}.copy{text-align:center;opac
 @media(max-width:560px){.grid,.grid.all,.how,.foot-grid{grid-template-columns:1fr}}
 
 .logo-name{height:72px;width:auto;max-width:520px;object-fit:contain;display:block}@media(max-width:700px){.logo-name{height:48px;max-width:300px}}
+
+.searchbox{gap:8px;align-items:center}.searchbox button{background:#0e7c7c;color:#fff;border:2px solid #0e7c7c;border-radius:999px;padding:11px 24px;font-size:16px;font-weight:700;cursor:pointer}.searchbox button:hover{background:#0a5c5c}
