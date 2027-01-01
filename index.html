@@ -70,17 +70,20 @@
 <div class="foot-links"><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div><div class="copy">© Shahid Digital Designs. All rights reserved.</div></footer>
 <script>
 let curCat=new URLSearchParams(location.search).get('cat')||'All';
-function applyFilter(){const q=(document.getElementById('siteSearch')?.value||'').toLowerCase();let n=0;
+function applyFilter(){const q=(document.getElementById('siteSearch')?.value||'').trim().toLowerCase();let n=0,nPop=0,nAll=0;
 document.querySelectorAll('.card').forEach(c=>{const cats=(c.dataset.cat||'').split('|');
-const ok=(curCat==='All'||cats.includes(curCat))&&c.dataset.title.includes(q);
-c.style.display=ok?'':'none';if(ok)n++});
-document.getElementById('noResult').hidden=n>0;const na=document.getElementById('noResultAll');if(na)na.hidden=n>0;const na=document.getElementById('noResultAll');if(na)na.hidden=n>0;const na=document.getElementById('noResultAll');if(na)na.hidden=n>0;
+const ok=(curCat==='All'||cats.includes(curCat))&&(q===''||(c.dataset.title||'').includes(q));
+c.style.display=ok?'':'none';if(ok){n++;if(c.closest('#all-products'))nAll++;else nPop++}});
+const nr=document.getElementById('noResult');if(nr)nr.hidden=nPop>0;
+const na=document.getElementById('noResultAll');if(na)na.hidden=nAll>0;
 const fs=document.getElementById('filterStatus');
-if(fs)fs.textContent=curCat==='All'?('Showing all '+n+' products'):('Showing '+curCat+': '+n+(n===1?' product':' products'));
+if(fs)fs.textContent=q?('Showing '+n+(n===1?' product':' products')+' for "'+q+'"'):(curCat==='All'?('Showing all '+n+' products'):('Showing '+curCat+': '+n+(n===1?' product':' products')));
 document.querySelectorAll('.cat-card').forEach(a=>a.classList.toggle('active',a.dataset.filter===curCat))}
-const ss=document.getElementById('siteSearch');const q0=new URLSearchParams(location.search).get('q');if(ss&&q0)ss.value=q0;if(ss)ss.addEventListener('input',applyFilter);
-const sb=document.getElementById('searchBtn');if(sb)sb.addEventListener('click',()=>{applyFilter();document.getElementById('products')?.scrollIntoView({behavior:'smooth'})});
-document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{curCat=a.dataset.filter;applyFilter()}));
+const ss=document.getElementById('siteSearch');const q0=new URLSearchParams(location.search).get('q');if(ss&&q0)ss.value=q0;
+if(ss)ss.addEventListener('input',()=>{curCat='All';applyFilter()});
+if(ss)ss.addEventListener('search',()=>{curCat='All';applyFilter()});
+const sb=document.getElementById('searchBtn');if(sb)sb.addEventListener('click',()=>{curCat='All';applyFilter();document.getElementById('products')?.scrollIntoView({behavior:'smooth'})});
+document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{curCat=a.dataset.filter;if(ss)ss.value='';applyFilter()}));
 applyFilter();
 </script><script>
 (function(){const root=document.getElementById('heroSlider');if(!root)return;const slides=[...root.querySelectorAll('.hero-slide')],dots=[...root.querySelectorAll('.hero-dot')];let i=0,timer;
