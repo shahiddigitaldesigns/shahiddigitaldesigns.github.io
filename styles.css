@@ -141,8 +141,10 @@ footer p{line-height:1.6}
   .brand-name{font-size:21px}
   .tagline{font-size:11px}
   .searchbox{order:2;flex:1 1 100%;margin-left:0}
-  .nav{order:3;overflow-x:auto;max-width:100%;padding-bottom:2px}
+  .nav{order:3;position:relative;flex-wrap:wrap;overflow:visible;max-width:100%;padding-bottom:2px}
   .nav a{padding:9px 12px}
+  .nav-dropdown{position:static}
+  .nav-menu{left:0;right:auto;min-width:min(240px,calc(100vw - 32px));max-width:calc(100vw - 32px);z-index:60}
   .hero{padding:28px 5% 24px}
   .hero h1{font-size:40px}
   .hero p{font-size:17px}
