@@ -67,7 +67,7 @@
 <li><a href="#products" data-filter="Technology">Technology & More</a></li></ul></div></div>
 <div class="foot-links"><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div><div class="copy">© Shahid Digital Designs. All rights reserved.</div></footer>
 <script>
-let curCat='All';
+let curCat=new URLSearchParams(location.search).get('cat')||'All';
 function applyFilter(){const q=(document.getElementById('siteSearch')?.value||'').toLowerCase();let n=0;
 document.querySelectorAll('.card').forEach(c=>{const cats=(c.dataset.cat||'').split('|');
 const ok=(curCat==='All'||cats.includes(curCat))&&c.dataset.title.includes(q);
